@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FoodieDelight</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">FoodieDelight</div>
+      <nav class="main-nav">
+        <a href="#">Inicio</a>
+        <a href="#">Recetas</a>
+        <a href="#">Contacto</a>
+      </nav>
+      <button class="btn login">Iniciar sesión</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Descubre platillos deliciosos cada día</h1>
+          <p>Recetas seleccionadas para que cocines con gusto y estilo.</p>
+          <button id="exploreBtn" class="btn primary">Explorar recetas</button>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <section class="recetas container" id="recetasSection">
+      <h2>Recetas</h2>
+      <div id="cardsGrid" class="cards-grid">
+      </div>
+    </section>
+
+    <section class="comentarios container" id="comentariosSection">
+      <h2>Comentarios recientes</h2>
+      <div id="commentsList" class="comments-list">
+      
+      </div>
+    </section>
+
+    <section class="about container">
+      <div class="about-grid">
+        <img src="https://picsum.photos/seed/salad/600/400" alt="Ensalada" />
+        <div>
+          <h2>FoodieDelight</h2>
+          <p>
+            FoodieDelight es un espacio para compartir recetas, imágenes y reseñas.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span>mil ideas una receta</small>
+      <nav>
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos</a>
+        <a href="#">Redes sociales</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

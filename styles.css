@@ -1,0 +1,214 @@
+:root{
+  --bg: #fffdf7;
+  --text: #222;
+  --muted: #666;
+  --primary: #ff6b35; /* naranja */
+  --accent: #ffd166;  /* amarillo */
+  --card-bg: #ffffff;
+  --radius: 12px;
+  --container-width: 1100px;
+  --gap: 24px;
+  --shadow: 0 6px 18px rgba(15,15,15,0.06);
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+.container{
+  width: calc(100% - 40px);
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.site-header{
+  background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+  position: sticky;
+  top:0;
+  z-index:50;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  justify-content:space-between;
+  padding:18px 0;
+}
+.logo{
+  font-weight:700;
+  font-size:20px;
+}
+.main-nav a{
+  margin:0 12px;
+  text-decoration:none;
+  color:var(--muted);
+}
+.btn{
+  border: none;
+  padding:10px 16px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn.login{
+  background:transparent;
+  color:var(--primary);
+  border:1px solid rgba(255,107,53,0.15);
+}
+.btn.primary{
+  background:var(--primary);
+  color:white;
+  box-shadow:var(--shadow);
+}
+
+.hero{
+  background: linear-gradient(90deg, rgba(255,255,255,0.95), rgba(255,255,255,0.95));
+  padding: 32px 0;
+}
+.hero-inner{
+  display:grid;
+  grid-template-columns: 1fr 520px;
+  gap: 32px;
+  align-items:center;
+}
+.hero-text h1{
+  font-size:40px;
+  margin:0 0 10px;
+  line-height:1.05;
+}
+.hero-text p{color:var(--muted); margin:0 0 18px;}
+
+.hero-image{
+  height:320px;
+  background-image: url('https://picsum.photos/seed/spaghetti/1200/800');
+  background-size:cover;
+  background-position:center;
+  border-radius:14px;
+  box-shadow:var(--shadow);
+}
+
+.recetas h2{
+  margin: 0 0 18px;
+  font-size:28px;
+}
+.cards-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap);
+}
+
+.card{
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  overflow:hidden;
+  box-shadow: var(--shadow);
+  display:flex;
+  flex-direction:column;
+}
+.card .img{
+  height:180px;
+  background-size:cover;
+  background-position:center;
+}
+.card .card-body{
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  flex:1;
+}
+.card h3{
+  margin:0;
+  font-size:18px;
+}
+.card p{
+  margin:0;
+  color:var(--muted);
+  font-size:14px;
+  flex:1;
+}
+.card .card-actions{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin-top:8px;
+}
+.small-btn{
+  background: transparent;
+  border: none;
+  color:var(--primary);
+  font-weight:600;
+  cursor:pointer;
+}
+
+.comentarios{ padding-top:8px; padding-bottom:40px; }
+.comentarios h2{ margin-bottom:12px; }
+.comments-list{
+  display:flex;
+  gap:12px;
+  flex-direction:column;
+}
+.comment{
+  background:white;
+  padding:12px;
+  border-radius:10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+}
+.comment .avatar{
+  height:44px;
+  width:44px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#ffd166,#ff6b35);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-weight:700;
+}
+
+.about-grid{
+  display:flex;
+  grid-template-columns: 380px 1fr;
+  gap:32px;
+  align-items:center;
+  margin: 12px 0 40px;
+}
+
+.site-footer{
+  border-top:1px solid rgba(0,0,0,0.04);
+  background:white;
+  padding:20px 0;
+}
+.footer-inner{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  justify-content:space-between;
+  color:var(--muted);
+}
+
+@media (max-width: 900px){
+  .hero-inner{ grid-template-columns: 1fr; }
+  .cards-grid{ grid-template-columns: repeat(2, 1fr); }
+  .about-grid{ grid-template-columns: 1fr; }
+}
+@media (max-width: 600px){
+  .header-inner{ padding:12px 0; gap:10px; }
+  .cards-grid{ grid-template-columns: 1fr; }
+  .hero-text h1{ font-size:28px; }
+  .hero-image{ height:220px; }
+  .logo{ font-size:18px; }
+}
